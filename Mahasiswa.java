@@ -42,6 +42,7 @@ public class Mahasiswa {
         this.ipk = ipk;
     }
 
+    // harus to string beb...
     @Override
     public String toString(){ 
         return "Nama: " + nama + " | Jurusan: " + jurusan + " | nim: " + nim + " | IPK: " + ipk;
